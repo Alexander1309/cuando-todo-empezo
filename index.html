@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un mes desde que empezó todo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header principal -->
+    <header class="header">
+        <h1 class="header__title">Un mes desde que empezó todo</h1>
+        <p class="header__subtitle">30 de noviembre – 30 de diciembre</p>
+        <p class="header__message" id="typingMessage"></p>
+    </header>
+
+    <!-- Línea del tiempo vertical -->
+    <main class="timeline">
+        <div class="timeline__line"></div>
+
+        <!-- Evento 1 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">27 de noviembre</time>
+                <h2 class="timeline__title">El inicio</h2>
+                <p class="timeline__text">
+                    Ese día te envié una solicitud en Facebook. Sin saberlo, estaba dando el primer paso hacia algo muy especial.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 2 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">29 de noviembre</time>
+                <h2 class="timeline__title">La primera señal</h2>
+                <p class="timeline__text">
+                    Aceptaste mi solicitud. Un gesto sencillo que encendió una ilusión bonita.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 3 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">29 de noviembre (más tarde)</time>
+                <h2 class="timeline__title">El primer "hola"</h2>
+                <p class="timeline__text">
+                    Te escribí por primera vez, con nervios y muchas ganas de conocerte.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 4 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">30 de noviembre</time>
+                <h2 class="timeline__title">Comenzó la travesía</h2>
+                <p class="timeline__text">
+                    Respondiste, y desde ahí las conversaciones empezaron a fluir y los días se sintieron distintos.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 5 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">Primeros días de diciembre</time>
+                <h2 class="timeline__title">Descubriéndonos</h2>
+                <p class="timeline__text">
+                    Mensajes, risas, silencios cómodos y una conexión que crecía poco a poco.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 6 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">Mitad de diciembre</time>
+                <h2 class="timeline__title">La cercanía</h2>
+                <p class="timeline__text">
+                    Me di cuenta de que me importabas más de lo que imaginaba, y que quería cuidarte y compartir contigo.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 7 -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+                <time class="timeline__date">Finales de diciembre</time>
+                <h2 class="timeline__title">Elegirnos con calma</h2>
+                <p class="timeline__text">
+                    Aprendimos, sentimos, cometimos errores y seguimos aquí, con más conciencia y cariño.
+                </p>
+            </div>
+        </article>
+
+        <!-- Evento 8 (Final) -->
+        <article class="timeline__event" data-animate>
+            <div class="timeline__marker timeline__marker--final"></div>
+            <div class="timeline__card timeline__card--final">
+                <time class="timeline__date">30 de diciembre</time>
+                <h2 class="timeline__title">Nuestro primer mes</h2>
+                <p class="timeline__text">
+                    Un mes desde que comenzó esta historia. No prometo perfección, pero sí presencia, respeto y amor sincero.
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer__text">Gracias por este primer mes tan bonito</p>
+    </footer>
+
+    <!-- Audio de fondo -->
+    <audio id="backgroundMusic" loop>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="main.js"></script>
+</body>
+</html>
